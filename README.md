@@ -72,4 +72,4 @@ jupyter notebook notebooks/tiktok_claims_classification.ipynb
 ## Author
 
 **Dariela Rodriguez**: political scientist (UBA) working in data analytics and AI, focused on social and political data.
-[LinkedIn](www.linkedin.com/in/darielarodriguezfortin)
+[LinkedIn](https://www.linkedin.com/in/darielarodriguezfortin)
